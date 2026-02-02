@@ -1,0 +1,35 @@
+# Core dependencies
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Data processing
+pandas>=2.0.0
+
+# Optional: For Excel export
+openpyxl>=3.1.0
+xlsxwriter>=3.1.0
+
+# Optional: For progress bars
+tqdm>=4.66.0
+
+# Optional: CLI interface
+click>=8.1.0
+
+# Optional: For async requests (Future)
+# aiohttp>=3.9.0
+# asyncio>=3.4.3
+
+# Optional: TikTok GitHub Library (Free alternative)
+# TikTokApi>=5.2.0
+# playwright>=1.40.0
+
+# Optional: Apify Client
+# apify-client>=1.6.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Code quality
+black>=23.0.0
+flake8>=6.1.0
